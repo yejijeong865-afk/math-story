@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# 파주 교하 수학이야기학원 공식 홈페이지
+Sitemap: https://yejijeong865-afk.github.io/math-story/sitemap.xml
