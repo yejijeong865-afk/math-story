@@ -4,7 +4,7 @@
 
 - 사이트: https://yejijeong865-afk.github.io/math-story/
 - 구성: 단일 `index.html` (반응형, 외부 라이브러리 없음) + `robots.txt` + `sitemap.xml` + `og-image.png`
-- 디자인: 칠판 초록 `#163628` · 크림 `#FAF8F2` · 분필 옐로우 `#F2C94C`
+- 디자인: 칠판 초록 `#163628`·`#1B4332` · 맑은 화이트 `#F7FAF8` · 소프트 세이지 `#E8F1EC`·`#D6E7DD` · 민트 `#52B788`
 - 폰트: Pretendard (CDN), Noto Serif KR (Google Fonts)
 
 ## 문의 정보
