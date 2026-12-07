@@ -468,6 +468,16 @@ button{font:inherit; cursor:pointer}
   -webkit-mask-image:linear-gradient(160deg, #000, transparent 80%);
           mask-image:linear-gradient(160deg, #000, transparent 80%);
 }
+
+.map-art{position:absolute; inset:0; pointer-events:none}
+.map-art .road{position:absolute; background:rgba(250,248,242,.62); box-shadow:0 0 0 1px rgba(22,54,40,.05)}
+.map-art .road--h{left:0; right:0; top:54%; height:24px}
+.map-art .road--v{top:0; bottom:0; left:60%; width:20px}
+.map-art .blk{position:absolute; background:rgba(22,54,40,.10); border-radius:8px; box-shadow:inset 0 0 0 1px rgba(22,54,40,.05)}
+.map-art .b1{left:7%; top:10%; width:27%; height:24%}
+.map-art .b2{left:9%; top:64%; width:24%; height:20%}
+.map-art .b3{left:68%; top:12%; width:24%; height:24%}
+.map-art .b4{left:66%; top:64%; width:26%; height:18%}
 .pin{
   position:absolute; left:50%; top:40%; transform:translate(-50%,-50%);
   display:flex; flex-direction:column; align-items:center; gap:8px; z-index:2;
@@ -975,6 +985,14 @@ button{font:inherit; cursor:pointer}
       </div>
 
       <div class="visit__map" data-reveal>
+        <div class="map-art" aria-hidden="true">
+          <span class="road road--h"></span>
+          <span class="road road--v"></span>
+          <span class="blk b1"></span>
+          <span class="blk b2"></span>
+          <span class="blk b3"></span>
+          <span class="blk b4"></span>
+        </div>
         <div class="pin" aria-hidden="true">
           <span class="pin__dot"></span>
           <span class="pin__label">수학이야기학원</span>
